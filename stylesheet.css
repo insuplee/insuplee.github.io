@@ -389,7 +389,7 @@ font-weight: 500;
 } 
 
 .titlest{
-	font-weight: 500; /* libold 와 톤 맞춤 */
+  font-weight: 700;
 }
 .keystrong{
 	font-weight: 500; /* About me 핵심 키워드 강조 */
